@@ -1,0 +1,39 @@
+body{
+  background-image: url(CS2banner.png);
+}
+.openBtn{
+    background-color: aqua;
+    border: none;
+    width: 200px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 40%;
+    margin-top: 20%;
+}
+.modal{
+    width: 400px;
+    position: absolute;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    left: 30%;
+    top: 20%;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hidden{
+    display: none;
+}
+
+.overlay{
+    background-color: rgba(0, 0, 0, 0.4);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: -1;
+}
